@@ -1,0 +1,82 @@
+# Core LaTeX auxiliary files
+*.aux
+*.lof
+*.log
+*.lot
+*.fls
+*.out
+*.toc
+*.fmt
+*.fot
+*.cb
+*.cb2
+
+# Intermediate documents
+*.dvi
+*.xdv
+*.bbl
+*.bcf
+*.blg
+*.run.xml
+*.synctex.gz
+*.synctex.gz(busy)
+*.nav
+*.snm
+*.vrb
+
+# Editor-specific files
+*~
+*.swp
+*.backup
+*.bak
+*.tmp
+
+# PDFLaTeX / XeLaTeX / LuaLaTeX
+*.fdb_latexmk
+*.pdfsync
+*.pdf_tex
+
+# Beamer specific
+*.nav
+*.snm
+*.vrb
+
+# TikZ externalization
+*.tikz
+*.tikz.*
+*.dpth
+*.md5
+
+# glossaries
+*.acn
+*.acr
+*.alg
+*.glg
+*.glo
+*.gls
+*.ist
+
+# minted cache
+_minted*
+*.pyg
+
+# latexmk
+latexmkrc
+
+# Other temp files
+*.spl
+*.auxlock
+
+# MacOS Finder
+.DS_Store
+
+# VSCode
+.vscode/
+
+# Logs and misc
+*.lof
+*.lot
+*.lol
+
+# Output files (you can remove *.pdf if you want to track final PDF)
+*.pdf

@@ -1,0 +1,69 @@
+\begin{frame}{Concept}
+\textbf{AI-based Adaptive MFA} is a form of multi-factor authentication in which 
+machine learning models \cite{pramila2022adaptive} evaluate the risk level of each login or access attempt 
+based on contextual information such as:
+\begin{itemize}
+    \item Device characteristics
+    \item Network conditions
+    \item Login location
+    \item User behavior patterns
+\end{itemize}
+
+Based on this risk score, the system automatically decides the appropriate 
+authentication level:
+\begin{itemize}
+    \item No MFA
+    \item Standard MFA
+    \item Strong MFA
+\end{itemize}
+\end{frame}
+
+
+\begin{frame}{Advantages}
+\begin{itemize}
+    \item \textbf{Reduced user friction:} MFA is triggered only when risk is detected, 
+    instead of on every login attempt \cite{ometov2018mfaSurvey}.
+
+    \item \textbf{Better detection of sophisticated attacks:} By learning user 
+    behavior and analyzing contextual signals, AI detects anomalies more 
+    accurately than static rule-based systems \cite{podapati2025adaptiveauth}.
+
+    \item \textbf{Flexible and adaptive:} The model continuously learns from new 
+    data and adjusts risk thresholds and authentication policies over time.
+\end{itemize}
+\end{frame}
+
+
+\begin{frame}{Disadvantages}
+\begin{itemize}
+    \item \textbf{Requires large, high-quality data:} Effective AI-based risk 
+    assessment depends on diverse behavioral, device, and network data \cite{pramila2022adaptive}.
+
+    \item \textbf{Higher implementation cost:} Requires machine learning 
+    infrastructure, a risk-scoring engine, system integration, and continuous 
+    maintenance \cite{ometov2018mfaSurvey}.
+
+    \item \textbf{Potential false positives/negatives:} Poorly tuned models may 
+    trigger unnecessary MFA requests or fail to detect risky activities \cite{podapati2025adaptiveauth}.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Example: Adaptive MFA in Action}
+
+\textbf{Scenario: Login from an Unusual Location}
+
+A user typically logs in from Vietnam, using the same laptop during working hours.
+However, the system detects a new login attempt from Europe at 2:00 AM.
+
+\begin{itemize}
+    \item The AI model identifies unusual location and login time.
+    \item Risk score is marked as \textbf{high}.
+    \item System requires \textbf{strong MFA} (e.g., FIDO2 key or biometric factor).
+\end{itemize}
+
+\begin{center}
+    \includegraphics[width=0.75\linewidth]{exampleAI.jpg}
+\end{center}
+
+\end{frame}
+

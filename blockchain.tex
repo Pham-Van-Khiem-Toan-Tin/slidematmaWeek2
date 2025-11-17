@@ -1,0 +1,56 @@
+% --- Slide 1: Concept ---
+\begin{frame}{Blockchain-Based Authentication: Concept}
+
+\textbf{Blockchain-based authentication} uses a decentralized, tamper-resistant 
+ledger to verify user identity without relying on a central authority \cite{liu2020lightweightBlockchain}.
+
+\begin{itemize}
+    \item Credentials or identity proofs stored on blockchain
+    \item Authentication via digital signatures (public/private keys)
+    \item Eliminates single point of failure
+    \item Common in DID, SSI, passwordless login, and IoT security \cite{sovrin2018ssi}
+\end{itemize}
+
+\end{frame}
+
+
+% % --- Slide 2: Advantages & Disadvantages ---
+\begin{frame}{Advantages \& Disadvantages}
+
+\textbf{Advantages:}
+\begin{itemize}
+    \item Decentralized identity verification \cite{ouaddah2017fairaccess}
+    \item Tamper-resistant authentication records \cite{liu2020lightweightBlockchain}
+    \item User privacy improved through zero-knowledge proofs \cite{khovratovich2021zkp}
+    \item Transparent and auditable access verification
+\end{itemize}
+
+    
+\textbf{Disadvantages:}
+\begin{itemize}
+    \item Slow transaction performance on public blockchains \cite{zheng2017overviewBlockchain}
+    \item Costs related to gas fee or private chain operation \cite{liu2020lightweightBlockchain}
+    \item Integration complexity with legacy systems \cite{ouaddah2017fairaccess}.
+\end{itemize}
+
+\end{frame}
+
+
+% % --- Slide 3: Example ---
+\begin{frame}{Example}
+
+\textbf{Example: Decentralized Identity (DID)}
+
+\begin{itemize}
+    \item A user stores a DID or public key on blockchain \cite{sovrin2018ssi}
+    \item Login via cryptographic challenge signed with private key
+    \item Smart contract verifies identity using signature validation
+    \item No password or central credential store required
+\end{itemize}
+
+\begin{center}
+    \includegraphics[width=0.7\linewidth]{blockchain.png}
+\end{center}
+
+
+\end{frame}
